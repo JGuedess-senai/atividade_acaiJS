@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="_css/style.css">
+    
+    <title>Forms SuperAçai</title>
+</head>
+
+<body>
+    <h1>FORMULARIO SUPERAÇAIAJIN</h1>
+
+    <form>
+        <table class="tabela">
+            <tr>
+                <th>Tamanhos</th>
+                <th>Preços</th>
+                <th>Ml</th>
+            <tr>
+                <td>Pequeno (P)</td>
+                <td>R$10,00</td>
+                <td>100ml</td>
+            </tr>
+            <tr>
+                <td>Médio (M)</td>
+                <td>R$15,00</td>
+                <td>300ml</td>
+            </tr>
+                <td>Grande (G)</td>
+                <td>R$20,00</td>
+                <td>500ml</td>
+            </tr>
+        </table>
+
+        <br>
+        <div class="button"> <input type="submit" name="enviar" id="compra" value="Comprar"></div>
+       
+    </form>
+<script>
+    function tamanho() {
+    var valor = 0
+    
+    let escolha = prompt ("Escolha entre os três tamanhos de copo: (P)Pequeno R$ 10,00; (M)Medio R$ 15,00; (G)Grande R$ 20,00")
+
+        if(escolha === "P" || escolha === "M" || escolha === "G"){
+        if(escolha == "P"){
+            var valor = 10.00
+        }
+        else if(escolha == "M"){
+            var valor = 15.00
+        }
+        else if(escolha == "G"){
+            var valor = 20.00
+        }
+    }else{
+        alert("Para selecionar o tamanho digite em maiusculo uma dessas opções: (P) para pequeno ou (M) para Medio e (G) para Grande")
+        return;
+    }
+
+    let pagamento = prompt("Escolha a forma que vai pagar em (D)Dinheiro ou (C)Cartão:")
+
+    if(pagamento == "D"){
+       let pagamentoD = prompt("Quanto vai inserir para pagar o valor?")
+
+        var diferenca = pagamentoD - valor
+
+        if(diferenca < 0){
+            alert("Está faltando: "+ diferenca)
+        }else if (diferenca > 0){
+            alert("O troco a te devolver será de: R$"+ diferenca)
+        }
+     }
+      if(pagamento == "C"){
+        let pagamentoC = valor * 0.05
+        let  valorC = pagamentoC + valor
+        alert("O valor a ser pago no cartão é: R$"+ valorC)
+      }
+}
+
+
+
+document.getElementById("compra").addEventListener("click", function() {
+    tamanho();
+});
+</script>
+</body>
+
+</html>

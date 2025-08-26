@@ -1,0 +1,50 @@
+body {
+    background-color: #4E0080;
+     background-image: url(../_imagens/goku.png);
+     background-repeat: no-repeat;
+     background-position: right;
+}
+
+h1 {
+    text-align: center;
+    font-family:cursive;
+    background-color: #8C0789;
+    border-style: dashed;
+    border-color: #CE9D3E;
+    color:#CE9D3E;
+    border-radius: 8px;
+}
+
+.tabela{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    font-size: 20px;
+    height: auto;
+    
+}
+
+.tabela tr{
+    background-color: white;
+    border: 10px solid black;
+}
+
+.button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#compra {
+    background-color: #9C31C9;
+    color: white;
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    justify-content: center;
+}
+
+.button :hover{
+    background-color: white;
+    color: black;
+}
